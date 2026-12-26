@@ -1,0 +1,6 @@
+{
+  "name": "A Little Piece of My Heart",
+  "description": "A romantic vintage letter experience crafted to share a handwritten note with someone very special.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
